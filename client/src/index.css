@@ -1,0 +1,466 @@
+/* =========================================
+   CODEQUEST - GLOBAL STYLES
+========================================= */
+
+:root {
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Arial,
+    sans-serif;
+
+  color: #0f172a;
+  background: #f8fafc;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color-scheme: light;
+}
+
+
+/* =========================================
+   GLOBAL RESET
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+
+  width: 100%;
+  min-height: 100%;
+
+  background: #f8fafc;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+
+  background: #f8fafc;
+
+  color: #0f172a;
+
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Arial,
+    sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
+/* =========================================
+   ROOT
+========================================= */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+
+  margin: 0;
+  padding: 0;
+}
+
+
+/* =========================================
+   GENERAL TYPOGRAPHY
+========================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Arial,
+    sans-serif;
+
+  color: #0f172a;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-top: 0;
+}
+
+p {
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   CODE
+========================================= */
+
+code,
+pre {
+  font-family:
+    "Consolas",
+    "Courier New",
+    monospace;
+}
+
+
+/* =========================================
+   LOGIN / REGISTER
+========================================= */
+
+.auth-container {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 32px 20px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #f8fafc 0%,
+      #f1f5f9 100%
+    );
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   AUTH CARD
+========================================= */
+
+.auth-card {
+  width: 100%;
+  max-width: 410px;
+
+  padding: 34px;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+
+  box-shadow:
+    0 8px 25px rgba(15, 23, 42, 0.06);
+
+  text-align: center;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   CODEQUEST TITLE
+========================================= */
+
+.auth-card h1 {
+  margin: 0 0 5px;
+
+  color: #2563eb;
+
+  font-size: 30px;
+  font-weight: 700;
+
+  line-height: 1.2;
+
+  letter-spacing: -0.5px;
+}
+
+
+/* =========================================
+   AUTH PAGE TITLE
+========================================= */
+
+.auth-card h2 {
+  margin: 0 0 24px;
+
+  color: #0f172a;
+
+  font-size: 20px;
+  font-weight: 650;
+
+  line-height: 1.3;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.auth-card form {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+
+  text-align: left;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.auth-card input {
+  width: 100%;
+
+  height: 44px;
+
+  padding: 0 13px;
+
+  background: #ffffff;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+
+  outline: none;
+
+  color: #0f172a;
+
+  font-size: 13px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.auth-card input:hover {
+  border-color: #94a3b8;
+}
+
+.auth-card input:focus {
+  border-color: #2563eb;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.08);
+
+  background: #ffffff;
+}
+
+.auth-card input::placeholder {
+  color: #94a3b8;
+}
+
+
+/* =========================================
+   AUTH BUTTON
+========================================= */
+
+.auth-card button {
+  width: 100%;
+
+  height: 44px;
+
+  margin-top: 3px;
+
+  padding: 0 15px;
+
+  background: #2563eb;
+
+  border: 1px solid #2563eb;
+  border-radius: 7px;
+
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.auth-card button:hover {
+  background: #1d4ed8;
+
+  border-color: #1d4ed8;
+
+  transform: translateY(-1px);
+}
+
+.auth-card button:active {
+  transform: translateY(0);
+}
+
+.auth-card button:disabled {
+  background: #94a3b8;
+
+  border-color: #94a3b8;
+
+  cursor: not-allowed;
+
+  transform: none;
+}
+
+
+/* =========================================
+   AUTH MESSAGE
+========================================= */
+
+.auth-card > p:not(.auth-switch) {
+  min-height: 18px;
+
+  margin: 14px 0 0;
+
+  color: #64748b;
+
+  font-size: 12px;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================
+   LOGIN / REGISTER SWITCH
+========================================= */
+
+.auth-switch {
+  margin: 18px 0 0;
+
+  color: #64748b;
+
+  font-size: 12px;
+
+  line-height: 1.5;
+}
+
+.auth-switch a {
+  color: #2563eb;
+
+  font-weight: 600;
+
+  text-decoration: none;
+
+  transition: color 0.2s ease;
+}
+
+.auth-switch a:hover {
+  color: #1d4ed8;
+
+  text-decoration: underline;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 500px) {
+
+  .auth-container {
+    padding: 20px 15px;
+  }
+
+  .auth-card {
+    max-width: 100%;
+
+    padding: 27px 20px;
+
+    border-radius: 10px;
+  }
+
+  .auth-card h1 {
+    font-size: 27px;
+  }
+
+  .auth-card h2 {
+    font-size: 19px;
+
+    margin-bottom: 21px;
+  }
+
+  .auth-card input {
+    height: 43px;
+
+    font-size: 13px;
+  }
+
+  .auth-card button {
+    height: 43px;
+  }
+}
+
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+
+  .auth-container {
+    padding: 15px 12px;
+  }
+
+  .auth-card {
+    padding: 24px 17px;
+  }
+
+  .auth-card h1 {
+    font-size: 25px;
+  }
+
+  .auth-card h2 {
+    font-size: 18px;
+  }
+}

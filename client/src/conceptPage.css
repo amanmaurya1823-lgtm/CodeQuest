@@ -1,0 +1,984 @@
+/* =========================================
+   CODEQUEST - PROFESSIONAL CONCEPT PAGE
+========================================= */
+
+.concept-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.concept-header {
+  height: 68px;
+  padding: 0 32px;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 8px 10px;
+
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+
+  color: #475569;
+  font-size: 13px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.back-button:hover {
+  background: #f1f5f9;
+  color: #2563eb;
+}
+
+.concept-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  color: #2563eb;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+
+/* =========================================
+   LESSON HERO
+========================================= */
+
+.lesson-hero {
+  background: #0f172a;
+  color: #ffffff;
+
+  padding: 38px 6.5%;
+
+  border-bottom: 1px solid #1e293b;
+  box-sizing: border-box;
+}
+
+.lesson-badge {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #60a5fa;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+}
+
+.lesson-badge svg {
+  width: 17px;
+  height: 17px;
+}
+
+.lesson-hero h1 {
+  margin: 12px 0 7px;
+
+  color: #ffffff !important;
+
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+
+  text-align: left;
+}
+
+.lesson-hero p {
+  max-width: 760px;
+
+  margin: 0;
+
+  color: #cbd5e1 !important;
+
+  font-size: 14px;
+  line-height: 1.6;
+
+  text-align: left;
+
+  opacity: 1;
+}
+
+
+/* =========================================
+   MAIN CONTENT LAYOUT
+========================================= */
+
+.lesson-content {
+  max-width: 1180px;
+
+  margin: 32px auto;
+  padding: 0 24px;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 24px;
+
+  box-sizing: border-box;
+}
+
+.lesson-main {
+  min-width: 0;
+}
+
+
+/* =========================================
+   LESSON SECTIONS
+========================================= */
+
+.lesson-section {
+  position: relative;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+
+  padding: 26px 28px;
+
+  margin-bottom: 18px;
+
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+
+  box-sizing: border-box;
+}
+
+.lesson-section h1,
+.lesson-section h2,
+.lesson-section h3,
+.lesson-section h4 {
+  color: #0f172a !important;
+  opacity: 1 !important;
+
+  text-align: left;
+
+  margin-top: 0;
+}
+
+.lesson-section h2 {
+  margin-bottom: 16px;
+
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.3;
+
+  letter-spacing: -0.2px;
+}
+
+.lesson-section p {
+  margin: 0;
+
+  color: #475569 !important;
+
+  font-size: 14px;
+  line-height: 1.75;
+
+  text-align: left;
+
+  opacity: 1;
+}
+
+
+/* =========================================
+   LISTS
+========================================= */
+
+.lesson-section ul,
+.lesson-section ol {
+  margin: 12px 0 0;
+
+  padding-left: 22px;
+
+  color: #475569;
+
+  font-size: 14px;
+  line-height: 1.7;
+
+  text-align: left;
+}
+
+.lesson-section li {
+  margin-bottom: 7px;
+  color: #475569;
+}
+
+
+/* =========================================
+   CODE BLOCK
+========================================= */
+
+.code-block {
+  margin-top: 18px;
+
+  overflow: hidden;
+
+  background: #0f172a;
+
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+.code-header {
+  min-height: 42px;
+
+  padding: 0 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  box-sizing: border-box;
+
+  background: #1e293b;
+
+  color: #cbd5e1 !important;
+
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.code-header svg {
+  color: #94a3b8;
+  width: 16px;
+  height: 16px;
+}
+
+.code-block pre {
+  margin: 0;
+  padding: 20px;
+
+  overflow-x: auto;
+
+  background: #0f172a;
+
+  color: #e2e8f0 !important;
+
+  font-family:
+    "Consolas",
+    "Courier New",
+    monospace;
+
+  font-size: 13px;
+  line-height: 1.7;
+
+  text-align: left;
+
+  white-space: pre;
+}
+
+.code-block code {
+  color: #e2e8f0 !important;
+}
+
+
+/* =========================================
+   OUTPUT
+========================================= */
+
+.output-block {
+  margin-top: 10px;
+
+  padding: 16px 18px;
+
+  background: #f8fafc;
+
+  border: 1px solid #e2e8f0;
+  border-left: 3px solid #2563eb;
+
+  border-radius: 6px;
+
+  color: #334155 !important;
+
+  font-family:
+    "Consolas",
+    "Courier New",
+    monospace;
+
+  font-size: 13px;
+
+  text-align: left;
+
+  overflow-x: auto;
+}
+
+.output-block pre {
+  margin: 0;
+
+  color: #334155 !important;
+
+  white-space: pre-wrap;
+}
+
+
+/* =========================================
+   WHAT YOU LEARNED
+========================================= */
+
+.learned-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 9px;
+
+  margin-top: 4px;
+}
+
+.learned-list div {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 10px;
+
+  padding: 10px 12px;
+
+  background: #f8fafc;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+
+  color: #475569 !important;
+
+  font-size: 13px;
+  line-height: 1.5;
+
+  text-align: left;
+}
+
+.learned-list svg {
+  flex-shrink: 0;
+
+  margin-top: 1px;
+
+  color: #059669;
+}
+
+
+/* =========================================
+   GAME / PRACTICE CARD
+========================================= */
+
+.lesson-game-card {
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+
+  padding: 18px 20px;
+
+  margin-bottom: 18px;
+
+  background: #ffffff;
+
+  border: 1px solid #dbeafe;
+  border-left: 3px solid #2563eb;
+
+  border-radius: 9px;
+
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+
+  box-sizing: border-box;
+}
+
+.game-icon {
+  width: 44px;
+  height: 44px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #eff6ff;
+
+  border: 1px solid #dbeafe;
+  border-radius: 8px;
+
+  color: #2563eb;
+}
+
+.game-icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+.lesson-game-card h2 {
+  margin: 0 0 4px;
+
+  color: #0f172a !important;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  text-align: left;
+}
+
+.lesson-game-card p {
+  margin: 0;
+
+  color: #64748b !important;
+
+  font-size: 12px;
+
+  text-align: left;
+}
+
+.play-game-button {
+  margin-left: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  padding: 9px 14px;
+
+  background: #2563eb;
+
+  border: none;
+  border-radius: 6px;
+
+  color: #ffffff !important;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.play-game-button:hover {
+  background: #1d4ed8;
+}
+
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.lesson-sidebar {
+  min-width: 0;
+}
+
+.sidebar-card {
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+
+  padding: 20px;
+
+  margin-bottom: 16px;
+
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+
+  box-sizing: border-box;
+}
+
+.sidebar-card h3 {
+  margin: 0 0 16px;
+
+  color: #0f172a !important;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  text-align: left;
+}
+
+
+/* =========================================
+   COURSE PROGRESS
+========================================= */
+
+.concept-progress-circle {
+  width: 90px;
+  height: 90px;
+
+  margin: 10px auto 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 6px solid #dbeafe;
+  border-top-color: #2563eb;
+
+  border-radius: 50%;
+
+  color: #2563eb;
+
+  font-size: 20px;
+  font-weight: 700;
+
+  box-sizing: border-box;
+}
+
+.sidebar-card p {
+  margin: 0 0 8px;
+
+  color: #64748b !important;
+
+  font-size: 12px;
+  line-height: 1.5;
+
+  text-align: center;
+}
+
+
+/* =========================================
+   CURRENT LESSON
+========================================= */
+
+.current-lesson {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  padding: 10px 0;
+
+  color: #2563eb !important;
+
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.current-lesson svg {
+  flex-shrink: 0;
+
+  color: #2563eb;
+}
+
+.concept-completed-badge {
+  margin-left: auto;
+
+  padding: 5px 8px;
+
+  background: #ecfdf5;
+
+  border: 1px solid #a7f3d0;
+  border-radius: 5px;
+
+  color: #059669;
+
+  font-size: 9px;
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================
+   CONCEPT INFORMATION
+========================================= */
+
+.sidebar-card .current-lesson + p {
+  text-align: left;
+}
+
+.sidebar-card:last-child p {
+  text-align: left;
+
+  margin-bottom: 8px;
+}
+
+
+/* =========================================
+   CONCEPT NAVIGATION
+========================================= */
+
+.concept-navigation {
+  display: flex;
+  justify-content: space-between;
+
+  gap: 12px;
+
+  margin-top: 20px;
+}
+
+.previous-concept-button,
+.next-concept-button {
+  min-height: 40px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  padding: 9px 13px;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+
+  color: #475569;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.next-concept-button {
+  margin-left: auto;
+}
+
+.previous-concept-button:hover:not(:disabled),
+.next-concept-button:hover:not(:disabled) {
+  border-color: #2563eb;
+
+  color: #2563eb;
+
+  background: #f8fafc;
+}
+
+.previous-concept-button:disabled,
+.next-concept-button:disabled {
+  opacity: 0.45;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================
+   LOADING / ERROR
+========================================= */
+
+.concept-loading,
+.concept-error {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-direction: column;
+
+  gap: 14px;
+
+  background: #f8fafc;
+}
+
+.concept-loading {
+  color: #64748b;
+
+  font-size: 14px;
+}
+
+.concept-error h2 {
+  margin: 0;
+
+  color: #0f172a;
+
+  font-size: 20px;
+}
+
+.concept-error button {
+  padding: 9px 15px;
+
+  background: #2563eb;
+
+  border: none;
+  border-radius: 6px;
+
+  color: #ffffff;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.concept-error button:hover {
+  background: #1d4ed8;
+}
+
+
+/* =========================================
+   MOBILE — TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .lesson-content {
+    grid-template-columns: 1fr;
+
+    max-width: 760px;
+  }
+
+  .lesson-sidebar {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 12px;
+
+    order: 2;
+  }
+
+  .sidebar-card {
+    margin-bottom: 0;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+  .concept-header {
+    height: 60px;
+
+    padding: 0 16px;
+  }
+
+  .concept-brand {
+    font-size: 17px;
+  }
+
+  .concept-brand svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .concept-brand span {
+    display: none;
+  }
+
+  .back-button {
+    padding: 7px 8px;
+
+    font-size: 12px;
+  }
+
+  .back-button svg {
+    width: 16px;
+    height: 16px;
+  }
+
+
+  /* Hero */
+
+  .lesson-hero {
+    padding: 28px 18px;
+  }
+
+  .lesson-badge {
+    font-size: 10px;
+  }
+
+  .lesson-hero h1 {
+    margin-top: 9px;
+
+    font-size: 24px;
+
+    line-height: 1.25;
+  }
+
+  .lesson-hero p {
+    font-size: 12px;
+
+    line-height: 1.6;
+  }
+
+
+  /* Main */
+
+  .lesson-content {
+    width: 100%;
+
+    margin: 20px auto;
+
+    padding: 0 14px;
+
+    display: block;
+
+    box-sizing: border-box;
+  }
+
+
+  /* Sections */
+
+  .lesson-section {
+    padding: 19px;
+
+    margin-bottom: 12px;
+
+    border-radius: 8px;
+  }
+
+  .lesson-section h2 {
+    font-size: 18px;
+
+    margin-bottom: 12px;
+  }
+
+  .lesson-section p {
+    font-size: 13px;
+
+    line-height: 1.7;
+  }
+
+
+  /* Code */
+
+  .code-header {
+    min-height: 38px;
+
+    padding: 0 12px;
+
+    font-size: 10px;
+  }
+
+  .code-block pre {
+    padding: 15px;
+
+    font-size: 11px;
+
+    line-height: 1.6;
+  }
+
+
+  /* Output */
+
+  .output-block {
+    padding: 13px;
+
+    font-size: 11px;
+  }
+
+
+  /* Game */
+
+  .lesson-game-card {
+    flex-wrap: wrap;
+
+    padding: 16px;
+  }
+
+  .lesson-game-card h2 {
+    font-size: 15px;
+  }
+
+  .lesson-game-card p {
+    font-size: 11px;
+  }
+
+  .play-game-button {
+    width: 100%;
+
+    margin-left: 0;
+
+    padding: 10px;
+  }
+
+
+  /* Sidebar */
+
+  .lesson-sidebar {
+    display: block;
+  }
+
+  .sidebar-card {
+    margin-bottom: 12px;
+
+    padding: 17px;
+  }
+
+  .sidebar-card h3 {
+    font-size: 15px;
+  }
+
+
+  /* Navigation */
+
+  .concept-navigation {
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-top: 14px;
+  }
+
+  .previous-concept-button,
+  .next-concept-button {
+    width: 100%;
+
+    justify-content: center;
+
+    box-sizing: border-box;
+  }
+
+  .next-concept-button {
+    margin-left: 0;
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 450px) {
+
+  .lesson-hero h1 {
+    font-size: 22px;
+  }
+
+  .lesson-section {
+    padding: 16px;
+  }
+
+  .lesson-section h2 {
+    font-size: 17px;
+  }
+
+  .lesson-section p {
+    font-size: 12px;
+  }
+
+  .learned-list div {
+    font-size: 11px;
+  }
+
+  .concept-completed-badge {
+    font-size: 8px;
+
+    padding: 4px 6px;
+  }
+
+}
