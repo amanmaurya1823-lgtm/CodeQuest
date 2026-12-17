@@ -667,11 +667,7 @@ const seedQuiz = async () => {
         continue;
       }
 
-      // Remove old quiz for this concept
-      await Quiz.deleteMany({
-        concept: concept._id,
-      });
-
+      if (await Quiz.exists({concept:concept._id})) continue;
       // Calculate total points automatically
       const totalPoints = quizDataItem.questions.reduce(
         (total, question) =>

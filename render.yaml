@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: codequest-aman1823
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm --prefix server install && npm --prefix client install --include=dev && npm --prefix client run build
+    startCommand: cd server && node seedCourses.js && node seedConcepts.js && node seedQuiz.js && node server.js
+    envVars:
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: NODE_VERSION
+        value: "22.16.0"

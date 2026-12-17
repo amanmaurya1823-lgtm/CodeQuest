@@ -29,15 +29,9 @@ const seedCourses = async () => {
 
     console.log("MongoDB connected");
 
-    // Remove old courses before inserting
-    await Course.deleteMany({});
-
-    // Insert new courses
-    const insertedCourses = await Course.insertMany(courses);
-
-    console.log("Courses inserted successfully:");
-    console.log(insertedCourses);
-
+    for (const course of courses) {
+      await Course.updateOne({title:course.title}, {$setOnInsert:course}, {upsert:true});
+    }
     await mongoose.connection.close();
     process.exit(0);
   } catch (error) {

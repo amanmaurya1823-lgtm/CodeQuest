@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.venv/
+venv/
+EcoFeed-env/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
