@@ -299,12 +299,6 @@ const seedConcepts = async () => {
       updatedConcepts.map((concept) => concept.title)
     );
 
-    console.log("Java concepts inserted successfully");
-
-    console.log(
-      insertedConcepts.map((concept) => concept.title)
-    );
-
     await mongoose.connection.close();
 
     process.exit(0);
